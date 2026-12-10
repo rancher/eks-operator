@@ -104,9 +104,9 @@ jobs:
           fi
 
           # renovate-local: goreleaser-x86_64
-          GORELEASER_VERSION="v2.20.3"
-          # renovate-local: goreleaser-x86_64=v2.20.3
-          GORELEASER_CHECKSUM_x86_64="a36d5d7d07a5e538e052cef2a9f93f1cd4af493cf5a3712b9177c1ebe360f0e7"
+          GORELEASER_VERSION="v2.20.5"
+          # renovate-local: goreleaser-x86_64=v2.20.5
+          GORELEASER_CHECKSUM_x86_64="ec0820f23721d75a7ab89286ef21d5bcc4693c499c8a4e2872de34bc7289fa7f"
 
           ARCH=$(uname -m)
           CHECKSUM="${GORELEASER_CHECKSUM_x86_64}"
