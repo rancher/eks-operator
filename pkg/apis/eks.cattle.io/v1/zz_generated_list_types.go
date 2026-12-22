@@ -29,7 +29,7 @@ import (
 // EKSClusterConfigList is a list of EKSClusterConfig resources
 type EKSClusterConfigList struct {
 	metav1.TypeMeta `json:",inline"`
-	metav1.ListMeta `json:"metadata"`
+	metav1.ListMeta `json:"metadata,omitempty"`
 
 	Items []EKSClusterConfig `json:"items"`
 }

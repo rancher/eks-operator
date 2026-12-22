@@ -3,6 +3,7 @@
   "extends": ["github>rancher/renovate-config//default#release"],
   "baseBranchPatterns": [
     "main",
+    "release-v2.17",
     "release-v2.16",
     "release-v2.15",
     "release-v2.14",
